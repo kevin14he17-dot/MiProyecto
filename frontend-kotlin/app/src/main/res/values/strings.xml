@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minimarket PRO</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="pos">Punto de Venta</string>
+    <string name="cash_drawer">Caja</string>
+    <string name="inventory">Inventario</string>
+    <string name="products">Productos</string>
+    <string name="reports">Reportes</string>
+    <string name="settings">Configuración</string>
+</resources>
