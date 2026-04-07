@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MiniMarket</string>
+    <string name="login_titulo">Iniciar Sesión</string>
+    <string name="login_usuario">Usuario</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_boton">Entrar</string>
+    <string name="dashboard_titulo">Panel Principal</string>
+    <string name="productos_titulo">Productos</string>
+    <string name="ventas_titulo">Nueva Venta</string>
+    <string name="inventario_titulo">Inventario</string>
+</resources>

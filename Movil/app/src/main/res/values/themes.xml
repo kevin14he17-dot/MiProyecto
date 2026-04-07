@@ -1,0 +1,7 @@
+<resources>
+    <!-- Tema base para MiniMarket -->
+    <style name="Theme.MiniMarket" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/verde_primario</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+</resources>
